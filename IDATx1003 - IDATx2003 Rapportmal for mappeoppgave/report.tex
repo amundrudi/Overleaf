@@ -1,0 +1,44 @@
+\documentclass[norsk]{ntnureport}
+
+\title{Rapportmal for mappeoppgave}
+\shorttitle{Rapportmal}
+\author{Navn Navnesen og Navn Navnesen}
+\shortauthor{Navnesen \& Navnesen}
+\date{19. februar 2024}
+
+
+\addbibresource{report.bib}
+
+\begin{document}
+\begin{figure}
+    \centering
+    \includegraphics[width=0.50\linewidth]{figurer/NTNU-logo.png}
+\end{figure}
+\begin{abstract}
+    [En kort oppsummering over hva denne rapporten handler om, de viktigste resultatene og konklusjonene. De fleste vil lese dette sammendraget for å vurdere om det er interessant nok til å sette seg ned og lese hele rapporten. Bruk derfor god tid på å formulere sammendraget på en slik måte at du trigger leseren sin interesse til å lese hele rapporten. Sammendraget skal kunne leses isolert, uten at man behøver å ha kjennskap til rapporten forøvrig.]
+\end{abstract}
+
+\clearpage
+
+\tableofcontents
+\listoffigures
+% \listoftables
+\lstlistoflistings
+
+\clearpage
+
+\input{kapitler/1-innledning}
+\input{kapitler/2-teori.tex}
+\input{kapitler/3-metode.tex}
+\input{kapitler/4-resultat.tex}
+\input{kapitler/5-drøfting.tex}
+\input{kapitler/6-konklusjon.tex}
+
+\printbibliography
+
+\appendix
+
+\input{kapitler/a-vedlegg.tex}
+\input{kapitler/b-ki-deklarasjon.tex}
+
+\end{document}
